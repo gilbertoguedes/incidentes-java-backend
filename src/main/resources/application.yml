@@ -1,0 +1,18 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: ms-incidentes-exercise
+  webflux:
+    base-path: /
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+  api-docs:
+    path: /v3/api-docs
+
+app:
+  nombre-ms: ms-incidentes
+  paquete: incidentes
